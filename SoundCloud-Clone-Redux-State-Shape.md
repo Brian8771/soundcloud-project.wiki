@@ -1,7 +1,10 @@
 ## SoundCloud Store Shape:
 ```js
 store = {
-    session: {},
+    session: {
+               user: {
+
+              },
     songDetail: {
         songId: {
                 songData,
