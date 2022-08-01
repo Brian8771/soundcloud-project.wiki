@@ -1,4 +1,9 @@
-```
+# `Soundcloud clone`
+
+## Database Schema Design
+
+![db.diagram](images/Soundcloud.png)
+
 ## API Documentation
 
 ## All endpoints that require authentication
@@ -1551,4 +1556,3 @@ Return songs filtered by query parameters.
       }
     }
     ```
-
